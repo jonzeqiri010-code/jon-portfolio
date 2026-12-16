@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Personal web developer portfolio">
+  <meta name="theme-color" content="#0b0d12">
+  <title>Portfolio — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Home">J<span>.</span>Z</a>
+    <nav id="nav"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav>
+    <a class="top-cta" href="#contact">Let's talk <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span><span id="availability">AVAILABLE FOR SELECTED PROJECTS</span></div>
+        <p class="intro-line">HELLO, I'M <span id="heroName">YOUR NAME</span></p>
+        <h1 id="heroHeadline">I build clean, useful <em>digital experiences.</em></h1>
+        <p class="hero-desc" id="heroBio">A web developer focused on building thoughtful, modern websites and useful digital products.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="#contact">Get in touch <span>↗</span></a></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstract developer illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card"><div class="core-top"><span></span><span></span><span></span><small>BUILD / CREATE</small></div><div class="code-lines"><i></i><i></i><i></i><i></i><i></i></div><div class="core-mark">J<span>.</span>Z</div><div class="core-bottom">DESIGN MINDS. BUILD WITH PURPOSE.</div></div>
+        <div class="floating-tag tag-one">{" clean_code "}</div><div class="floating-tag tag-two">HTML · CSS · JS</div><div class="floating-tag tag-three">01 — 04</div>
+      </div>
+      <div class="hero-foot"><span>BASED IN <b id="location">KOSOVO</b></span><span>SCROLL TO EXPLORE ↓</span><span>WEB DEVELOPMENT</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span class="label-line"></span></div>
+      <div class="about-grid"><h2 class="section-heading reveal">Curious by nature.<br><em>Developer by choice.</em></h2><div class="about-copy reveal"><p id="aboutBio">I enjoy turning ideas into clear, functional and engaging web experiences. I care about the details, the user experience and writing maintainable code.</p><p class="muted">I’m always learning, improving my process and looking for opportunities to build something meaningful.</p><a class="arrow-link" href="#contact">More about working together <span>↗</span></a></div></div>
+      <div class="skills-wrap"><span class="micro-label">TOOLS & TECHNOLOGIES</span><div class="skills" id="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span></div></div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-label"><span>02 / WHAT I DO</span><span class="label-line"></span></div>
+      <div class="services-head"><h2 class="section-heading reveal">What I can<br><em>help you build.</em></h2><p class="muted reveal">From the first idea to the final detail, I focus on making the web work beautifully.</p></div>
+      <div class="service-list" id="servicesList"><article class="service-item"><span>01</span><div><h3>Website Development</h3><p>Responsive websites built around your goals.</p></div><b>↗</b></article><article class="service-item"><span>02</span><div><h3>Frontend Development</h3><p>Clean interfaces with thoughtful interactions.</p></div><b>↗</b></article><article class="service-item"><span>03</span><div><h3>Website Maintenance</h3><p>Updates, improvements and ongoing support.</p></div><b>↗</b></article></div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-label"><span>03 / SELECTED WORK</span><span class="label-line"></span></div>
+      <div class="work-head"><h2 class="section-heading reveal">Selected <em>projects.</em></h2><span class="micro-label">A FEW THINGS I'VE WORKED ON</span></div>
+      <div class="project-grid" id="projects"><article class="project-card"><div class="project-visual visual-one"><span>PROJECT / 01</span><b>01</b><i>↗</i></div><div class="project-meta"><div><h3>Project One</h3><p>Website</p></div><span>↗</span></div></article><article class="project-card"><div class="project-visual visual-two"><span>PROJECT / 02</span><b>02</b><i>↗</i></div><div class="project-meta"><div><h3>Project Two</h3><p>Web Application</p></div><span>↗</span></div></article></div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="section-label"><span>04 / CONTACT</span><span class="label-line"></span></div>
+      <div class="contact-content"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br><em>it happen.</em></h2><a class="contact-email" id="emailLink" href="mailto:">Add your email address <span>↗</span></a><p class="muted" id="contactLocation">Kosovo · Open to opportunities</p></div>
+      <div class="social-links" id="socialLinks"></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">J<span>.</span>Z</a><span>© <span id="year"></span> — BUILT WITH PURPOSE</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="/app.js"></script>
+</body></html>

@@ -1,0 +1,24 @@
+{
+  "profile": {
+    "name": "Jon Zeqiri",
+    "role": "Web Developer",
+    "headline": "Building practical websites with clean, thoughtful design.",
+    "bio": "I'm Jon Zeqiri, a web developer from Kosovo focused on building responsive websites and improving through practical projects.",
+    "location": "Kosovo",
+    "email": "",
+    "availability": "Available for selected projects"
+  },
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js"
+  ],
+  "services": [],
+  "projects": [],
+  "socials": {
+    "github": "",
+    "linkedin": "",
+    "instagram": ""
+  }
+}

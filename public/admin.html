@@ -2,11 +2,11 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portfolio Admin</title><link rel="stylesheet" href="/admin.css"></head>
 <body><main class="admin-shell"><a class="back" href="/">← View portfolio</a><section class="panel"><div class="admin-head"><div><p class="eyebrow">J.Z. / CONTROL PANEL</p><h1>Portfolio <em>admin.</em></h1></div><span class="status">PRIVATE AREA</span></div>
 <div id="loginView"><p class="hint">Sign in to edit your public portfolio content.</p><form id="loginForm"><label>Username<input name="username" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Sign in</button><p class="error" id="loginError"></p></form></div>
-<div id="editorView" hidden><div class="toolbar"><p class="hint">Changes are saved to your local content file.</p><button id="logout" class="secondary">Log out</button></div>
+<div id="editorView" hidden><div class="toolbar"><p class="hint">Changes are saved to the portfolio backend.</p><button id="logout" class="secondary">Log out</button></div>
 <form id="contentForm">
 <h2>Profile</h2><div class="fields two"><label>Name<input name="name"></label><label>Professional title<input name="role"></label></div><label>Headline<input name="headline"></label><label>Short bio<textarea name="bio" rows="4"></textarea></label><div class="fields two"><label>Location<input name="location"></label><label>Email<input name="email" type="email"></label></div><label>Availability text<input name="availability"></label>
 <h2>Skills</h2><p class="hint">One skill per line.</p><textarea name="skills" rows="3"></textarea>
 <h2>Services</h2><p class="hint">One service per line, format: Title | Description</p><textarea name="services" rows="5"></textarea>
 <h2>Projects</h2><p class="hint">One project per line, format: Title | Category | Description | URL</p><textarea name="projects" rows="6"></textarea>
 <h2>Social links</h2><div class="fields two"><label>GitHub URL<input name="github"></label><label>LinkedIn URL<input name="linkedin"></label><label>Instagram URL<input name="instagram"></label></div>
-<button class="primary" type="submit">Save changes</button><p class="message" id="saveMessage"></p></form></div></section></main><script src="/admin.js"></script></body></html>
+<button class="primary" type="submit">Save changes</button><p class="message" id="saveMessage"></p></form></div></section></main><script src="/config.js"></script><script src="/admin.js"></script></body></html>

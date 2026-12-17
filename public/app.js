@@ -1,10 +1,11 @@
 const $ = (s) => document.querySelector(s);
+const API_BASE = (window.PORTFOLIO_API_URL || '').replace(/\/$/, '');
 const esc = (value='') => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeLink = (value) => { try { const u = new URL(value); return ['http:','https:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } };
 
 async function loadPortfolio() {
   try {
-    const res = await fetch('/api/content', { cache: 'no-store' });
+    const res = await fetch(`${API_BASE}/api/content`, { cache: 'no-store', credentials: 'include' });
     if (!res.ok) throw new Error('Could not load portfolio content');
     const data = await res.json();
     const p = data.profile || {};

@@ -1,7 +1,8 @@
 const $ = s => document.querySelector(s);
+const API_BASE = (window.PORTFOLIO_API_URL || '').replace(/\/$/, '');
 let current = null;
 async function api(url, options={}) {
-  const res = await fetch(url, { ...options, headers: { 'Content-Type':'application/json', ...(options.headers||{}) } });
+  const res = await fetch(`${API_BASE}${url}`, { ...options, credentials: 'include', headers: { 'Content-Type':'application/json', ...(options.headers||{}) } });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(data.error || 'Request failed');
   return data;
